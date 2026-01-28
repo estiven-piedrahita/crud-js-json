@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+/* FORMULARIO */
+.form {
+    background: #020617;
+    padding: 20px;
+    border-radius: 12px;
+    display: grid;
+    gap: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.form input,
+.form textarea,
+.form select {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #020617;
+    color: white;
+    border: 1px solid #1e293b;
+}
+
+.form textarea {
+    resize: none;
+    height: 80px;
+}
+
+.form button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.form button:hover {
+    background: #1d4ed8;
+}
+
+/* CARDS */
+.cards {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #020617;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 1.2rem;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.8rem;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: #1e293b;
+    width: fit-content;
+}
+
+/* BOTONES */
+.actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.btn {
+    flex: 1;
+    padding: 6px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: 0.2s;
+}
+
+.edit {
+    background: #16a34a;
+    color: white;
+}
+
+.edit:hover {
+    background: #15803d;
+}
+
+.delete {
+    background: #dc2626;
+    color: white;
+}
+
+.delete:hover {
+    background: #b91c1c;
+}
